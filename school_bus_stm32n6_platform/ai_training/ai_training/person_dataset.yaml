@@ -1,9 +1,0 @@
-# 路径相对于本 YAML 文件，也可以改成绝对路径。
-path: dataset
-train: images/train
-val: images/val
-test: images/test
-
-# 本项目只训练一个类别。YOLO 标签文件中的类别编号必须为 0。
-names:
-  0: person
