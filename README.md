@@ -1,2 +1,0 @@
-# school_bus_stm32n6_platform
-一个基于STM32n6的智能安全终端~
