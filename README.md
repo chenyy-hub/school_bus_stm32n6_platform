@@ -5,30 +5,6 @@
 安全决策、传感器处理和通信协议与 STM32 HAL 解耦，可以在主机上执行回归测试。板级实现通过
 `board_port` 接入 CubeMX 工程；Linux 端通过 SocketCAN 接收状态帧并提供监控页面。
 
-## 当前状态
-
-| 模块 | 状态 | 验证方式 |
-|---|---|---|
-| 安全状态机、滤波、DTC、升级协议 | 已实现 | `make test` |
-| FreeRTOS 任务划分与运行时接口 | 已实现，待实板调度验证 | `make freertos-check` |
-| AI 检测结果筛选 | 已实现 | 主机单元测试 |
-| Linux SocketCAN 监控 | 已实现 | `make linux-check`、仿真模式 |
-| 扩展载板接口定义与接线 | 已完成设计 | 接线表与参考原理图 |
-| STM32N6570-DK HAL/NPU 板级绑定 | 待实板接入 | `board_port_stm32n6570_dk.c` |
-
-## 快速开始
-
-```bash
-make test
-make demo
-make linux-check
-make freertos-check
-make board-check
-make monitor
-```
-
-```
-
 ## 目录
 
 ```text
